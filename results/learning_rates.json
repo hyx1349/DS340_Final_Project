@@ -1,0 +1,248 @@
+{
+  "ablation_live_100": [
+    0.001,
+    "online"
+  ],
+  "ablation_live_25": [
+    0.001,
+    "target"
+  ],
+  "ablation_live_probe_100": [
+    0.01,
+    "target"
+  ],
+  "ablation_live_probe_25": [
+    0.003,
+    "target"
+  ],
+  "ablation_lpft_100": [
+    0.003,
+    "target"
+  ],
+  "ablation_lpft_25": [
+    0.003,
+    "target"
+  ],
+  "ablation_masked_100": [
+    0.001,
+    "online"
+  ],
+  "ablation_masked_25": [
+    0.003,
+    "online"
+  ],
+  "ablation_masked_probe_100": [
+    0.01,
+    "target"
+  ],
+  "ablation_masked_probe_25": [
+    0.003,
+    "target"
+  ],
+  "ablation_mlp_probe_100": [
+    0.01,
+    "online"
+  ],
+  "ablation_mlp_probe_25": [
+    0.003,
+    "online"
+  ],
+  "ablation_mlp_random_100": 0.003,
+  "ablation_mlp_random_25": 0.003,
+  "ablation_readout_100": [
+    0.001,
+    "target"
+  ],
+  "ablation_readout_25": [
+    0.003,
+    "target"
+  ],
+  "ablation_readout_probe_100": [
+    0.001,
+    "online"
+  ],
+  "ablation_readout_probe_25": [
+    0.003,
+    "target"
+  ],
+  "ablation_vicreg_100": [
+    0.001,
+    "target"
+  ],
+  "ablation_vicreg_25": [
+    0.003,
+    "online"
+  ],
+  "ablation_vicreg_probe_100": [
+    0.001,
+    "target"
+  ],
+  "ablation_vicreg_probe_25": [
+    0.003,
+    "target"
+  ],
+  "jepa_finetune_1": [
+    0.001,
+    "target"
+  ],
+  "jepa_finetune_10": [
+    0.003,
+    "target"
+  ],
+  "jepa_finetune_100": [
+    0.001,
+    "online"
+  ],
+  "jepa_finetune_2": [
+    0.001,
+    "target"
+  ],
+  "jepa_finetune_25": [
+    0.001,
+    "target"
+  ],
+  "jepa_finetune_5": [
+    0.001,
+    "online"
+  ],
+  "jepa_long_finetune_1": [
+    0.001,
+    "target"
+  ],
+  "jepa_long_finetune_10": [
+    0.003,
+    "online"
+  ],
+  "jepa_long_finetune_100": [
+    0.003,
+    "target"
+  ],
+  "jepa_long_finetune_2": [
+    0.001,
+    "target"
+  ],
+  "jepa_long_finetune_25": [
+    0.003,
+    "online"
+  ],
+  "jepa_long_finetune_5": [
+    0.003,
+    "online"
+  ],
+  "jepa_long_probe_1": [
+    0.03,
+    "target"
+  ],
+  "jepa_long_probe_10": [
+    0.03,
+    "target"
+  ],
+  "jepa_long_probe_100": [
+    0.003,
+    "online"
+  ],
+  "jepa_long_probe_2": [
+    0.03,
+    "target"
+  ],
+  "jepa_long_probe_25": [
+    0.03,
+    "target"
+  ],
+  "jepa_long_probe_5": [
+    0.03,
+    "target"
+  ],
+  "jepa_multi_finetune_1": [
+    0.0003,
+    "online"
+  ],
+  "jepa_multi_finetune_10": [
+    0.001,
+    "target"
+  ],
+  "jepa_multi_finetune_100": [
+    0.001,
+    "target"
+  ],
+  "jepa_multi_finetune_2": [
+    0.003,
+    "target"
+  ],
+  "jepa_multi_finetune_25": [
+    0.003,
+    "online"
+  ],
+  "jepa_multi_finetune_5": [
+    0.001,
+    "target"
+  ],
+  "jepa_multi_finetune_all": [
+    0.001,
+    "online"
+  ],
+  "jepa_multi_probe_1": [
+    0.003,
+    "online"
+  ],
+  "jepa_multi_probe_10": [
+    0.03,
+    "online"
+  ],
+  "jepa_multi_probe_100": [
+    0.003,
+    "target"
+  ],
+  "jepa_multi_probe_2": [
+    0.01,
+    "online"
+  ],
+  "jepa_multi_probe_25": [
+    0.03,
+    "online"
+  ],
+  "jepa_multi_probe_5": [
+    0.03,
+    "online"
+  ],
+  "jepa_probe_1": [
+    0.01,
+    "online"
+  ],
+  "jepa_probe_10": [
+    0.03,
+    "target"
+  ],
+  "jepa_probe_100": [
+    0.003,
+    "online"
+  ],
+  "jepa_probe_2": [
+    0.03,
+    "online"
+  ],
+  "jepa_probe_25": [
+    0.01,
+    "online"
+  ],
+  "jepa_probe_5": [
+    0.03,
+    "online"
+  ],
+  "lstm_1": 0.003,
+  "lstm_10": 0.01,
+  "lstm_100": 0.01,
+  "lstm_2": 0.03,
+  "lstm_25": 0.01,
+  "lstm_5": 0.01,
+  "lstm_all": 0.003,
+  "random_probe_100": 0.003,
+  "random_probe_25": 0.01,
+  "transformer_scratch_1": 0.0003,
+  "transformer_scratch_10": 0.003,
+  "transformer_scratch_100": 0.001,
+  "transformer_scratch_2": 0.003,
+  "transformer_scratch_25": 0.001,
+  "transformer_scratch_5": 0.003,
+  "transformer_scratch_all": 0.0003
+}
